@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bicicletar em números · Ciclourb</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="css/painel.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca">
+      <svg class="marca-icone" viewBox="0 0 40 24" aria-hidden="true">
+        <circle cx="8" cy="15" r="7"/><circle cx="32" cy="15" r="7"/>
+        <path d="M8 15 L16 5 H26 L32 15 M16 5 L21 15 H8 M14 2 H19"/>
+      </svg>
+      <div>
+        <h1>Bicicletar em números</h1>
+        <p id="frase-periodo" class="frase-periodo" aria-live="polite">Carregando dados…</p>
+      </div>
+    </div>
+    <div id="filtro-ano" class="regua" role="group" aria-label="Período"></div>
+  </header>
+  <main class="grade">
+    <section class="mapa-wrap" aria-label="Mapa das estações e da malha cicloviária">
+      <div id="mapa" class="mapa"></div>
+    </section>
+    <section class="painel">
+      <div id="selecao" class="selecao" hidden></div>
+      <nav class="abas" role="tablist" aria-label="Seções do painel">
+        <button role="tab" data-aba="resumo">Visão geral</button>
+        <button role="tab" data-aba="viagens">Evolução</button>
+        <button role="tab" data-aba="estacao">Perfil</button>
+        <button role="tab" data-aba="od">Origem e destino</button>
+        <button role="tab" data-aba="classificacao">Estações</button>
+      </nav>
+      <div id="conteudo" class="conteudo" role="tabpanel"></div>
+      <footer id="rodape" class="rodape"></footer>
+    </section>
+  </main>
+  <pre id="bench" hidden></pre>
+  <script src="vendor/maplibre-gl.js"></script>
+  <script src="vendor/chart.umd.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
